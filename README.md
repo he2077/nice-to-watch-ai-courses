@@ -6,6 +6,7 @@ A curated collection of high-quality AI courses that are worth watching. Courses
 
 - [AI Foundations & LLMs](#ai-foundations--llms)
 - [AI Agents](#ai-agents)
+- [AI Safety](#ai-safety)
 - [Reinforcement Learning](#reinforcement-learning)
 
 ## AI Foundations & LLMs
@@ -29,6 +30,17 @@ Stanford's graduate-level course explores how AI agents can improve through inte
 - **Format:** YouTube playlist, 9 lectures
 - **Length:** About 10 hours 40 minutes
 - **Level:** Graduate / advanced
+
+## AI Safety
+
+### [Stanford CS120: Introduction to AI Safety](https://web.stanford.edu/class/cs120/index.html#course)
+
+Stanford's introduction to AI safety examines how to build reliable, ethical, and aligned AI systems, spanning human preferences, data limitations, interpretability, adversarial robustness, and evaluation. It also addresses systemic concerns such as governance, scalable oversight, socio-technical deployment risks, and the limits of current safety techniques.
+
+- **Provider:** Stanford University
+- **Format:** Course website with readings, slides, and lecture recordings
+- **Length:** 10 weeks, typically two 80-minute sessions per week
+- **Level:** Introductory / intermediate; familiarity with machine learning and statistics is helpful
 
 ## Reinforcement Learning
 
