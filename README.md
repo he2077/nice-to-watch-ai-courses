@@ -5,6 +5,7 @@ A curated collection of high-quality AI courses that are worth watching. Courses
 ## Categories
 
 - [AI Foundations & LLMs](#ai-foundations--llms)
+- [Generative Models](#generative-models)
 - [AI Agents](#ai-agents)
 - [AI Safety](#ai-safety)
 - [Reinforcement Learning](#reinforcement-learning)
@@ -20,6 +21,17 @@ Zico Kolter's Carnegie Mellon course builds modern AI from the ground up, moving
 - **Format:** YouTube course, 20 lectures with [hands-on assignments](https://modernaicourse.org)
 - **Length:** About 20 hours of video
 - **Level:** Introductory / intermediate
+
+## Generative Models
+
+### [KAIST CS492(D): Diffusion Models and Their Applications](https://www.youtube.com/playlist?list=PLyi5FHzX7hBxtkKUZLRdiq5C01QimCno2)
+
+Minhyuk Sung's course develops the theory and practice of diffusion-based generative models, from DDPMs and DDIMs to classifier-free guidance, latent diffusion, ControlNet, LoRA, inversion, and inverse problems. It also covers score distillation, diffusion synchronization, probability-flow ODEs, flow matching, and modern image and video applications.
+
+- **Provider:** Korea Advanced Institute of Science and Technology (KAIST)
+- **Format:** YouTube playlist, 18 videos with [slides and programming assignments](https://mhsung.github.io/kaist-cs492d-fall-2024/)
+- **Length:** About 16 hours
+- **Level:** Advanced; deep-learning fundamentals and PyTorch experience recommended
 
 ## AI Agents
 
