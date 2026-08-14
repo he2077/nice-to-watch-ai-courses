@@ -8,6 +8,7 @@ A curated collection of high-quality AI courses that are worth watching. Courses
 - [AI Agents](#ai-agents)
 - [AI Safety](#ai-safety)
 - [Reinforcement Learning](#reinforcement-learning)
+- [Robotics & Embodied AI](#robotics--embodied-ai)
 
 ## AI Foundations & LLMs
 
@@ -51,6 +52,17 @@ Stanford's applied deep reinforcement learning course covers imitation learning,
 - **Provider:** Stanford Online
 - **Format:** YouTube playlist, 18 lectures and 1 tutorial
 - **Length:** About 20 hours 35 minutes
+- **Level:** Graduate / advanced
+
+## Robotics & Embodied AI
+
+### [UC Berkeley CS 294-277: Robots That Learn](https://www.youtube.com/playlist?list=PLPaC96j0xdLcYLTSoSk9PO1Yg-1udJd-S)
+
+Jitendra Malik's robot learning course connects kinematics, dynamics, touch, vision, motor control, and motion planning with reinforcement learning, behavior cloning, and visual imitation. Case studies cover locomotion, navigation, dexterous manipulation, and the role of language in long-horizon robot planning.
+
+- **Provider:** University of California, Berkeley
+- **Format:** YouTube playlist, 15 videos with [slides and readings](https://robots-that-learn.github.io/)
+- **Length:** About 15 hours
 - **Level:** Graduate / advanced
 
 ## Contributing
