@@ -22,6 +22,15 @@ Zico Kolter's Carnegie Mellon course builds modern AI from the ground up, moving
 - **Length:** About 20 hours of video
 - **Level:** Introductory / intermediate
 
+### [University of Waterloo CS 886: Recent Advances on Foundation Models](https://cs.uwaterloo.ca/~wenhuche/teaching/cs886/)
+
+Wenhu Chen's research-oriented course surveys foundation models across language, vision, and multimodal AI, including transformers, pretraining, scaling laws, efficient training and inference, instruction tuning, and RLHF. Later sessions cover diffusion and image generation, multimodal pretraining, tool augmentation, retrieval-augmented generation, and current research papers.
+
+- **Provider:** University of Waterloo
+- **Format:** Course website, 24 scheduled sessions with slides, readings, and lecture recordings
+- **Length:** 12-week seminar, meeting weekly for two 80-minute sessions
+- **Level:** Graduate / advanced
+
 ## Generative Models
 
 ### [KAIST CS492(D): Diffusion Models and Their Applications](https://www.youtube.com/playlist?list=PLyi5FHzX7hBxtkKUZLRdiq5C01QimCno2)
