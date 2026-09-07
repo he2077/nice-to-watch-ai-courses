@@ -5,6 +5,7 @@ A curated collection of high-quality AI courses that are worth watching. Courses
 ## Categories
 
 - [AI Foundations & LLMs](#ai-foundations--llms)
+- [Deep Learning](#deep-learning)
 - [Generative Models](#generative-models)
 - [AI Agents](#ai-agents)
 - [AI Safety](#ai-safety)
@@ -30,6 +31,17 @@ Wenhu Chen's research-oriented course surveys foundation models across language,
 - **Format:** Course website, 24 scheduled sessions with slides, readings, and lecture recordings
 - **Length:** 12-week seminar, meeting weekly for two 80-minute sessions
 - **Level:** Graduate / advanced
+
+## Deep Learning
+
+### [CMU 11-785: Introduction to Deep Learning](https://deeplearning.cs.cmu.edu/F26/index.html)
+
+Bhiksha Raj and Rita Singh's course builds a broad, implementation-oriented understanding of deep learning, beginning with neural networks, backpropagation, optimization, CNNs, and sequence models. It progresses through attention, transformers, LLMs, autoencoders, diffusion and adversarial models, graph neural networks, energy-based models, and deployment.
+
+- **Provider:** Carnegie Mellon University
+- **Format:** Fall 2026 course website, 29 scheduled lectures with slides, assignments, and [public recordings](https://www.youtube.com/channel/UC8hYZGEkI2dDO8scT8C5UQA) released progressively
+- **Length:** Full-semester course
+- **Level:** Graduate / advanced; Python, calculus, linear algebra, and basic probability required
 
 ## Generative Models
 
