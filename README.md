@@ -5,6 +5,7 @@ A curated collection of high-quality AI courses that are worth watching. Courses
 ## Categories
 
 - [AI Foundations & LLMs](#ai-foundations--llms)
+- [Mathematics for AI](#mathematics-for-ai)
 - [Deep Learning](#deep-learning)
 - [Generative Models](#generative-models)
 - [AI Agents](#ai-agents)
@@ -31,6 +32,17 @@ Wenhu Chen's research-oriented course surveys foundation models across language,
 - **Format:** Course website, 24 scheduled sessions with slides, readings, and lecture recordings
 - **Length:** 12-week seminar, meeting weekly for two 80-minute sessions
 - **Level:** Graduate / advanced
+
+## Mathematics for AI
+
+### [Mathematics for Machine Learning and Data Science](https://www.deeplearning.ai/specializations/mathematics-for-machine-learning-and-data-science/)
+
+Luis Serrano's beginner-friendly specialization develops the essential mathematics behind machine learning through linear algebra, calculus, probability, statistics, and optimization. Visual explanations and hands-on Python labs connect concepts such as eigenvectors, gradient descent, probability distributions, statistical inference, MLE, and MAP directly to practical AI problems.
+
+- **Provider:** DeepLearning.AI
+- **Format:** Three-course online specialization with videos, quizzes, assignments, and Python labs
+- **Length:** About 3 months at 5 hours per week
+- **Level:** Beginner / intermediate; high-school mathematics and basic Python recommended
 
 ## Deep Learning
 
