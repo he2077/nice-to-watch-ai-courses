@@ -33,6 +33,15 @@ Wenhu Chen's research-oriented course surveys foundation models across language,
 - **Length:** 12-week seminar, meeting weekly for two 80-minute sessions
 - **Level:** Graduate / advanced
 
+### [Stanford CS525: Training Data for AI](https://ludwigschmidt.github.io/cs525-winter2026-website/#schedule)
+
+Ludwig Schmidt’s graduate seminar examines how training datasets for language and multimodal models are built, filtered, and evaluated. Topics include data for pretraining and post-training, deduplication, data attribution, synthetic data, and data mixing.
+
+- **Provider:** Stanford University
+- **Format:** Winter 2026 course website with lecture slides, readings, and a course project
+- **Length:** 10 weeks, typically two 80-minute sessions per week
+- **Level:** Graduate / advanced; familiarity with machine learning and transformers recommended
+
 ## Mathematics for AI
 
 ### [Mathematics for Machine Learning and Data Science](https://www.deeplearning.ai/specializations/mathematics-for-machine-learning-and-data-science/)
