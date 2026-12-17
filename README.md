@@ -42,6 +42,15 @@ Ludwig Schmidt’s graduate seminar examines how training datasets for language 
 - **Length:** 10 weeks, typically two 80-minute sessions per week
 - **Level:** Graduate / advanced; familiarity with machine learning and transformers recommended
 
+### [Stanford MS&E 319: Efficient Generative Language Models](https://web.stanford.edu/class/msande319/)
+
+Stanford’s research-oriented course examines how to design and run language models under a limited compute budget. Topics include mixtures of experts, sparse attention, KV-cache compression, quantization, speculative decoding, and efficient post-training.
+
+- **Provider:** Stanford University
+- **Format:** Autumn 2026 course website with lecture slides, selected notes, readings, and written assignments
+- **Length:** 16 lectures, typically two 80-minute sessions per week
+- **Level:** Graduate / advanced; prior coursework in NLP or language models recommended
+
 ## Mathematics for AI
 
 ### [Mathematics for Machine Learning and Data Science](https://www.deeplearning.ai/specializations/mathematics-for-machine-learning-and-data-science/)
